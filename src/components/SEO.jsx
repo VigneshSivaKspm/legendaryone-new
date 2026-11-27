@@ -1,5 +1,6 @@
 import React from "react";
 import { Helmet } from "react-helmet-async";
+import { INSTAGRAM_URL } from "../config/social";
 
 const SITE_URL = "https://legendaryone.in";
 const SITE_NAME = "Legendary One";
@@ -27,7 +28,7 @@ const siteDefaults = {
     geo: { latitude: "11.4603552", longitude: "77.3343575" },
     mapUrl: "https://maps.app.goo.gl/26wsg5W7WJZnHcR99",
     sameAs: [
-      "https://www.instagram.com/legendaryone.in",
+      INSTAGRAM_URL,
       "https://www.linkedin.com/company/legendary-one",
       "https://twitter.com/LegendaryOneIn",
       "https://g.page/r/Cb2SDZGcOe-HEBM",

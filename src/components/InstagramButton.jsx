@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
-
-const IG_URL = "https://www.instagram.com/legendaryonehub";
+import { INSTAGRAM_URL } from "../config/social";
 
 /**
  * Floating Instagram button (right edge, above the chatbot launcher).
@@ -20,7 +19,7 @@ const InstagramButton = () => {
 
   return (
     <a
-      href={IG_URL}
+      href={INSTAGRAM_URL}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Follow Legendary One on Instagram"
