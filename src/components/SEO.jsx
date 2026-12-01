@@ -17,7 +17,7 @@ const siteDefaults = {
     name: SITE_NAME,
     legalName: "Legendary One",
     email: "legendaryoneff@gmail.com",
-    telephone: "+91-7339596165",
+    telephone: "+91-7904596165",
     address: {
       streetAddress: "4, Eswaramoorthi Street, Kasipalayam",
       addressLocality: "Gobi",

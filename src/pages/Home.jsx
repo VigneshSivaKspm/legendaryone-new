@@ -11,6 +11,7 @@ import Industries from "./Industries";
 import Projects from "./Projects";
 import Leadership from "./Leadership";
 import Contact from "./Contact";
+import Internship from "./Internship";
 import HeroDecor from "../components/effects/HeroDecor";
 import NetworkCanvas from "../components/effects/NetworkCanvas";
 import CountUp from "../components/effects/CountUp";
@@ -542,7 +543,7 @@ const Home = () => {
                 </svg>
               </Link>
               <a
-                href="tel:+917339596165"
+                href="tel:+917904596165"
                 className="inline-flex items-center gap-2 px-8 py-3.5 bg-white/10 text-white font-bold rounded-full border border-white/20 hover:bg-white/20 hover:-translate-y-0.5 transition-all duration-200 text-sm"
               >
                 <svg
@@ -594,6 +595,7 @@ const Home = () => {
         <Technologies hideSEO={true} />
         <Industries hideSEO={true} />
         <Leadership hideSEO={true} />
+        <Internship hideSEO={true} />
 
         {/* ── Pre-Footer Scarcity CTA ────────────────── */}
         <section className="py-24 bg-gradient-to-br from-[#060d1a] via-navy to-[#081228] relative overflow-hidden">
@@ -679,7 +681,7 @@ const Home = () => {
                 </svg>
               </Link>
               <a
-                href="https://wa.me/917339596165?text=Hi!%20I%20want%20to%20claim%20my%20free%20discovery%20call%20spot."
+                href="https://wa.me/917904596165?text=Hi!%20I%20want%20to%20claim%20my%20free%20discovery%20call%20spot."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500/15 text-green-300 font-bold rounded-full border border-green-500/30 text-sm hover:bg-green-500/25 hover:-translate-y-0.5 transition-all duration-200"

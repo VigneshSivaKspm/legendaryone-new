@@ -559,12 +559,12 @@ const PrivacyPolicy = () => {
               <div>
                 <p className="text-slate-400 text-sm">WhatsApp</p>
                 <a
-                  href="https://wa.me/917339596165"
+                  href="https://wa.me/917904596165"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-azure hover:text-llime transition font-semibold"
                 >
-                  +91 7339 596 165
+                  +91 7904 596 165
                 </a>
               </div>
               <div>

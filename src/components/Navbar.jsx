@@ -79,7 +79,7 @@ const Navbar = ({ announcementVisible = false }) => {
         <RouterNavLink
           to="/projects"
           className={({ isActive }) =>
-            `flex flex-col items-center px-2 sm:px-5 py-1.5 sm:py-2.5 rounded-xl transition-all duration-200 border-2 bg-llime/35 border-llime/60 hover:bg-llime/45 ${
+            `flex flex-col items-center px-2 sm:px-5 lg:px-3 xl:px-5 whitespace-nowrap py-1.5 sm:py-2.5 rounded-xl transition-all duration-200 border-2 bg-llime/35 border-llime/60 hover:bg-llime/45 ${
               isActive
                 ? "shadow-[0_0_20px_rgba(200,240,120,0.3)]"
                 : "hover:shadow-[0_0_20px_rgba(200,240,120,0.3)]"
@@ -95,7 +95,7 @@ const Navbar = ({ announcementVisible = false }) => {
         </RouterNavLink>
 
         {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center gap-0.5" ref={dropdownRef}>
+        <div className="hidden lg:flex items-center gap-0.5 whitespace-nowrap" ref={dropdownRef}>
           <NavItem to="/">Home</NavItem>
           <NavItem to="/about">About</NavItem>
 
@@ -230,10 +230,11 @@ const Navbar = ({ announcementVisible = false }) => {
           </div>
 
           <NavItem to="/why">Why Us</NavItem>
+          <NavItem to="/internship">Internship</NavItem>
 
           <Link
             to="/contact"
-            className="ml-2 px-4 py-2 text-azure text-[13px] font-bold rounded-full border border-azure/30 hover:bg-azure/10 transition-all duration-200"
+            className="hidden xl:block ml-2 px-4 py-2 text-azure text-[13px] font-bold rounded-full border border-azure/30 hover:bg-azure/10 transition-all duration-200"
           >
             Contact
           </Link>
@@ -291,6 +292,7 @@ const Navbar = ({ announcementVisible = false }) => {
               ["/leadership", "Reviews"],
               ["/industries", "Industries"],
               ["/why", "Why Us"],
+              ["/internship", "Internship"],
             ].map(([to, label]) => (
               <Link
                 key={to}
@@ -336,7 +338,7 @@ const NavItem = ({ to, children }) => (
   <RouterNavLink
     to={to}
     className={({ isActive }) =>
-      `relative px-3 py-2 text-[13px] font-semibold rounded-lg transition-colors ${
+      `relative px-2 xl:px-3 py-2 text-[13px] font-semibold rounded-lg transition-colors ${
         isActive
           ? "text-azure bg-blue-50/70"
           : "text-slate-600 hover:text-azure hover:bg-blue-50/70"

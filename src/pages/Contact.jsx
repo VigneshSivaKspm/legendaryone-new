@@ -94,8 +94,8 @@ const Contact = ({ hideSEO = false }) => {
     {
       icon: "M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z",
       label: "Phone",
-      value: "+91 733 959 6165",
-      href: "tel:+917339596165",
+      value: "+91 790 459 6165",
+      href: "tel:+917904596165",
       color: "from-llime to-green-400",
     },
     {
@@ -119,7 +119,7 @@ const Contact = ({ hideSEO = false }) => {
       {!hideSEO && (
         <SEO
           title="Contact Us | Free Project Consultation — Legendary One"
-          description="Contact Legendary One for a free project consultation. Call +91 7339596165, WhatsApp us, or fill the form. Based in Gobi, Erode, Tamil Nadu. We respond within 24 hours — no commitment, no cost, just results."
+          description="Contact Legendary One for a free project consultation. Call +91 7904596165, WhatsApp us, or fill the form. Based in Gobi, Erode, Tamil Nadu. We respond within 24 hours — no commitment, no cost, just results."
           pathname="/contact"
           keywords="contact Legendary One, hire web developer India, IT agency contact Erode Tamil Nadu, free web development consultation, get website quote India, contact software agency"
         />
@@ -342,7 +342,7 @@ const Contact = ({ hideSEO = false }) => {
                             onChange={handleChange}
                             onFocus={handleFocus}
                             onBlur={handleBlur}
-                            placeholder="+91 7339596165"
+                            placeholder="+91 7904596165"
                             className="w-full pl-11 pr-4 py-3 bg-transparent text-navy placeholder-slate-400 text-sm focus:outline-none font-medium"
                           />
                         </div>

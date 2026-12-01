@@ -31,6 +31,8 @@ const LeadCapturePopup = () => {
 
   const show = useCallback(() => {
     if (triggered) return;
+    // Don't interrupt students filling in the internship application
+    if (window.location.pathname.startsWith("/internship")) return;
     if (sessionStorage.getItem("lead_popup_shown")) return;
     setTriggered(true);
     sessionStorage.setItem("lead_popup_shown", "1");

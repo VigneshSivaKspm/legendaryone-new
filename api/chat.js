@@ -1,6 +1,6 @@
 import Groq from "groq-sdk";
 
-const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
+const DEFAULT_MODEL = "openai/gpt-oss-120b";
 
 const SYSTEM_PROMPT = `You are **Leo** 🤖 — the sharp, witty, and deeply knowledgeable AI assistant for **Legendary One**, a premium IT solutions company. You're not a generic chatbot — you're a brand ambassador who genuinely knows everything about the company and loves helping people.
 
@@ -105,7 +105,7 @@ When sharing project links, pick 3-5 most relevant to their industry/need rather
 
 ## 📞 CONTACT & AVAILABILITY
 
-- 💬 **WhatsApp:** +91 7339596165 — fastest response, usually within minutes
+- 💬 **WhatsApp:** +91 7904596165 — fastest response, usually within minutes
 - 📧 **Email:** legendaryoneff@gmail.com
 - 🌐 **Website:** legendaryoneff.com
 - 📍 **Location:** Gobi, Erode, Tamil Nadu, India (serving clients globally)
@@ -220,16 +220,14 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: "Method not allowed" });
   }
 
-  const { messages } = req.body;
+  const { messages } = req.body || {};
 
   if (!messages || !Array.isArray(messages) || messages.length === 0) {
     return res.status(400).json({ error: "Messages array is required" });
   }
 
-  if (
-    !process.env.GROQ_API_KEY ||
-    process.env.GROQ_API_KEY === "your_groq_api_key_here"
-  ) {
+  const apiKey = process.env.GROQ_API_KEY?.trim();
+  if (!apiKey || apiKey === "your_groq_api_key_here") {
     return res.status(500).json({
       error: "Groq API key not configured",
       reply:
@@ -237,6 +235,10 @@ export default async function handler(req, res) {
       needsWhatsApp: true,
     });
   }
+
+  // Created per request so local `node server.js` has loaded .env first
+  const groq = new Groq({ apiKey });
+  const model = process.env.GROQ_MODEL?.trim() || DEFAULT_MODEL;
 
   try {
     const groqMessages = [
@@ -246,21 +248,22 @@ export default async function handler(req, res) {
 
     const completion = await groq.chat.completions.create({
       messages: groqMessages,
-      model: "llama-3.3-70b-versatile",
+      model,
       temperature: 0.65,
-      max_tokens: 500,
+      max_tokens: 1024,
       top_p: 0.9,
+      ...(model.startsWith("openai/gpt-oss") ? { reasoning_effort: "low" } : {}),
     });
 
     const reply =
-      completion.choices[0]?.message?.content ||
+      completion.choices[0]?.message?.content?.trim() ||
       "I apologize, I couldn't process that. Please try again!";
     const lastUserMessage = messages[messages.length - 1]?.content || "";
     const needsWhatsApp = shouldSuggestWhatsApp(lastUserMessage, reply);
 
     return res.status(200).json({ reply, needsWhatsApp });
   } catch (error) {
-    console.error("[Chat API Error]:", error.message);
+    console.error("[Chat API Error]:", error?.status ?? "", error?.message ?? error);
 
     return res.status(200).json({
       reply:

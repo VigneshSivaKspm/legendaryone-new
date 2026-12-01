@@ -16,6 +16,7 @@ import Industries from "./pages/Industries";
 import WhyLegendaryOne from "./pages/WhyPrimetel";
 import Contact from "./pages/Contact";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
+import Internship from "./pages/Internship";
 import SoftwareDevelopment from "./pages/services/SoftwareDevelopment";
 import WebDevelopment from "./pages/services/WebDevelopment";
 import Branding from "./pages/services/Branding";
@@ -134,6 +135,7 @@ function App() {
         <Route path="/industries" element={<Industries />} />
         <Route path="/why" element={<WhyLegendaryOne />} />
         <Route path="/why-legendary" element={<WhyLegendaryOne />} />
+        <Route path="/internship" element={<Internship />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
       </Routes>

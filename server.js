@@ -2,6 +2,8 @@ import express from "express";
 import nodemailer from "nodemailer";
 import cors from "cors";
 import dotenv from "dotenv";
+import chatHandler from "./api/chat.js";
+import internshipHandler from "./api/internship.js";
 
 dotenv.config();
 
@@ -83,6 +85,12 @@ app.post("/api/contact", async (req, res) => {
     });
   }
 });
+
+// Chatbot endpoint (same handler Vercel runs in production)
+app.post("/api/chat", chatHandler);
+
+// Internship application endpoint (same handler Vercel runs in production)
+app.post("/api/internship", internshipHandler);
 
 // Health check
 app.get("/api/health", (req, res) => {

@@ -24,7 +24,7 @@ Your website now features a **world-class AI chatbot powered by Groq** and **alw
 ### 2. **WhatsApp Button** 💬
 
 - **Location:** Below chatbot at `bottom-5 right-5`
-- **Direct Link:** +91 7339596165
+- **Direct Link:** +91 7904596165
 - **Always visible** on every page
 
 ### 3. **Global Visibility**
@@ -161,7 +161,7 @@ Add to **Vercel Dashboard** → **Settings** → **Environment Variables**:
 
 WhatsApp Link
 
-**Current:** +91 7339596165
+**Current:** +91 7904596165
 
 To change:
 
@@ -342,7 +342,7 @@ The `needsWhatsApp` flag indicates when customers are directed to WhatsApp. Moni
 
 ### WhatsApp link not working
 
-1. Verify phone number: +91 7339596165
+1. Verify phone number: +91 7904596165
 2. Check `WHATSAPP_URL` variable
 3. Ensure user has WhatsApp installed
 4. Test on both desktop and mobile
@@ -351,7 +351,7 @@ The `needsWhatsApp` flag indicates when customers are directed to WhatsApp. Moni
 
 ## 📞 Support Contacts
 
-**WhatsApp:** +91 7339596165  
+**WhatsApp:** +91 7904596165  
 **Email:** legendaryoneff@gmail.com  
 **Groq API:** https://console.groq.com
 

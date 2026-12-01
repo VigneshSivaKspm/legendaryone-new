@@ -29,7 +29,7 @@ const StickyMobileCTA = () => {
           ⚡ Get Free Quote
         </Link>
         <a
-          href="tel:+917339596165"
+          href="tel:+917904596165"
           className="flex-shrink-0 w-11 h-11 bg-azure/20 rounded-full flex items-center justify-center border border-azure/30 active:scale-95 transition-transform"
           aria-label="Call us"
         >
@@ -48,7 +48,7 @@ const StickyMobileCTA = () => {
           </svg>
         </a>
         <a
-          href="https://wa.me/917339596165?text=Hi!%20I%20want%20a%20free%20quote."
+          href="https://wa.me/917904596165?text=Hi!%20I%20want%20a%20free%20quote."
           target="_blank"
           rel="noopener noreferrer"
           className="flex-shrink-0 w-11 h-11 bg-green-500/20 rounded-full flex items-center justify-center border border-green-500/30 active:scale-95 transition-transform"

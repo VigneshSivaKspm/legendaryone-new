@@ -254,8 +254,8 @@ export default async function handler(req, res) {
 
               <div style="margin-top:28px;background:#0f172a;border-radius:10px;padding:20px 24px;text-align:center;">
                 <div style="color:#94a3b8;font-size:12px;margin-bottom:12px;">Need a faster response? Reach us on WhatsApp:</div>
-                <a href="https://wa.me/917339596165" style="display:inline-block;background:#25D366;color:#fff;font-weight:700;font-size:14px;padding:10px 28px;border-radius:8px;text-decoration:none;">💬 Chat on WhatsApp</a>
-                <div style="color:#64748b;font-size:11px;margin-top:8px;">+91 7339596165 · Usually replies in minutes</div>
+                <a href="https://wa.me/917904596165" style="display:inline-block;background:#25D366;color:#fff;font-weight:700;font-size:14px;padding:10px 28px;border-radius:8px;text-decoration:none;">💬 Chat on WhatsApp</a>
+                <div style="color:#64748b;font-size:11px;margin-top:8px;">+91 7904596165 · Usually replies in minutes</div>
               </div>
             </div>
             <!-- Footer -->

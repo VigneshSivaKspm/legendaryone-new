@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect, useCallback } from "react";
 import NetworkCanvas from "./effects/NetworkCanvas";
 
-const WHATSAPP_URL = "https://wa.me/917339596165";
+const WHATSAPP_URL = "https://wa.me/917904596165";
 const WHATSAPP_TEXT = encodeURIComponent(
   "Hi Legendary One! I'd like to discuss a project with your team.",
 );
@@ -164,7 +164,7 @@ const WhatsAppCard = ({ slim = false }) => (
         Chat with our expert team
       </div>
       <div className="opacity-80 font-normal leading-tight mt-0.5">
-        +91 7339596165 · Replies in minutes
+        +91 7904596165 · Replies in minutes
       </div>
     </div>
     <svg
