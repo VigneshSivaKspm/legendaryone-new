@@ -158,7 +158,7 @@ const ApplicationForm = () => {
       setError(
         err.status === 400
           ? err.message
-          : "We couldn't submit your application. Please check your connection and try again, or WhatsApp us on +91 790 459 6165.",
+          : "We couldn't submit your application. Please refresh the page and try again, or WhatsApp us on +91 790 459 6165.",
       );
     } finally {
       setSubmitting(false);
