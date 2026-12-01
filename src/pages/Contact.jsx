@@ -136,8 +136,11 @@ const Contact = ({ hideSEO = false }) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Badge */}
           <div className="flex justify-center mb-4" data-aos="fade-up">
-            <span className="inline-flex items-center gap-2 px-3 py-1 text-xs font-bold text-azure bg-azure/10 rounded-full uppercase tracking-widest border border-azure/20">
-              <span className="w-1.5 h-1.5 rounded-full bg-azure animate-pulse"></span>
+            <span className="lo-badge-motion inline-flex items-center gap-2 px-3 py-1 text-xs font-bold text-azure bg-azure/10 rounded-full uppercase tracking-widest border border-azure/20">
+              <span className="relative flex w-1.5 h-1.5">
+                <span className="lo-dot-ping absolute inset-0 rounded-full bg-azure" />
+                <span className="relative w-1.5 h-1.5 rounded-full bg-azure" />
+              </span>
               Contact Us
             </span>
           </div>

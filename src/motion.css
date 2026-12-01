@@ -179,6 +179,64 @@
     opacity: 0;
   }
 }
+@keyframes loBadgeFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(42, 127, 255, 0.12);
+  }
+  50% {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(42, 127, 255, 0.24);
+  }
+}
+@keyframes loDotPing {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  75%,
+  100% {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+
+/* ── Section badge motion ──────────────────────────────────────── */
+.lo-badge-motion {
+  position: relative;
+  overflow: hidden;
+  animation: loBadgeFloat 3.4s ease-in-out infinite;
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+  will-change: transform;
+}
+.lo-badge-motion::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 45%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255, 255, 255, 0.7),
+    transparent
+  );
+  transform: translateX(0) skewX(-20deg);
+  animation: loBtnShine 3.8s ease-in-out infinite;
+  will-change: transform;
+}
+.lo-badge-motion:hover {
+  animation-play-state: paused;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 10px 26px rgba(42, 127, 255, 0.26);
+}
+.lo-dot-ping {
+  animation: loDotPing 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
 
 /* ── Hero decoration ───────────────────────────────────────────── */
 .lo-parallax {
@@ -523,6 +581,9 @@ a[class*="rounded-full"][class*="bg-llime"]:not([class*="absolute"]):not([class*
   .lo-mouse::after,
   .lo-sweep::after,
   .lo-pulse-ring,
+  .lo-badge-motion,
+  .lo-badge-motion::after,
+  .lo-dot-ping,
   .mq-track {
     animation: none !important;
   }
