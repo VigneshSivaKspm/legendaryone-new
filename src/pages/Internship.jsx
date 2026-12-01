@@ -121,17 +121,6 @@ const Laurel = ({ flip = false }) => (
   </svg>
 );
 
-// Best effort: the application is already stored in Firebase, so a failed email
-// must not tell the student to submit again.
-const notifyByEmail = (values) => {
-  fetch("/api/internship", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(values),
-    keepalive: true,
-  }).catch((err) => console.warn("Internship email not sent:", err));
-};
-
 const ApplicationForm = () => {
   const [fields, setFields] = React.useState(EMPTY_FORM);
   const [submitting, setSubmitting] = React.useState(false);
@@ -162,13 +151,14 @@ const ApplicationForm = () => {
     setSubmitting(true);
     try {
       await saveInternshipApplication(result.values);
-      notifyByEmail(result.values);
       setSubmitted(true);
       setFields(EMPTY_FORM);
     } catch (err) {
       console.error("Internship application not saved:", err);
       setError(
-        "We couldn't submit your application. Please check your connection and try again, or WhatsApp us on +91 790 459 6165.",
+        err.status === 400
+          ? err.message
+          : "We couldn't submit your application. Please check your connection and try again, or WhatsApp us on +91 790 459 6165.",
       );
     } finally {
       setSubmitting(false);
