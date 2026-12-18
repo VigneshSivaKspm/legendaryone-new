@@ -1,0 +1,14 @@
+rules_version = '2';
+
+// Applications are written exclusively by the backend (/api/internship)
+// using the Firebase Admin service account, so browsers cannot read, create,
+// update, or delete this collection directly.
+// If this Firebase project already has rules, merge only this match block into
+// your existing "match /databases/{database}/documents" section.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /internshipApplications/{applicationId} {
+      allow read, write: if false;
+    }
+  }
+}
