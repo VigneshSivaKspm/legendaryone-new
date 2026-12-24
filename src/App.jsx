@@ -12,6 +12,7 @@ import Services from "./pages/Services";
 import Leadership from "./pages/Leadership";
 import Projects from "./pages/Projects";
 import Demo from "./pages/Demo";
+import Products from "./pages/Products";
 import Technologies from "./pages/Technologies";
 import Industries from "./pages/Industries";
 import WhyLegendaryOne from "./pages/WhyPrimetel";
@@ -78,7 +79,7 @@ function ScrollReveal() {
 
 // The Demo page is a full-screen showcase: no offer bar, header or floating
 // buttons, so nothing covers the websites on display.
-const useOnDemo = () => /^\/demo\/?$/i.test(useLocation().pathname);
+const useOnDemo = () => /^\/(demo|products)\/?$/i.test(useLocation().pathname);
 
 function HideOnDemo({ children }) {
   return useOnDemo() ? null : children;
@@ -150,6 +151,7 @@ function App() {
         <Route path="/leadership" element={<Leadership />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/demo" element={<Demo />} />
+        <Route path="/products" element={<Products />} />
         <Route path="/technologies" element={<Technologies />} />
         <Route path="/industries" element={<Industries />} />
         <Route path="/why" element={<WhyLegendaryOne />} />

@@ -24,7 +24,7 @@ const DemoCard = ({ demo, onPreview }) => (
           <span className="sm:hidden absolute inset-0 bg-gradient-to-b from-slate-100 to-slate-200">
             <img
               src={demo.mobileImage}
-              alt={`${demo.name} website on mobile`}
+              alt={`${demo.name} on mobile`}
               width="585"
               height="1266"
               loading="lazy"
@@ -39,7 +39,7 @@ const DemoCard = ({ demo, onPreview }) => (
           <span className="hidden sm:block absolute inset-0">
             <img
               src={demo.image}
-              alt={`${demo.name} website on desktop`}
+              alt={`${demo.name} on desktop`}
               width="1008"
               height="630"
               loading="lazy"
@@ -90,7 +90,7 @@ const DemoCard = ({ demo, onPreview }) => (
           rel="noopener noreferrer"
           className={`${button} border border-slate-300 text-navy hover:border-navy hover:bg-slate-50`}
         >
-          {demo.soon ? "Enquire now" : "Get this website"}
+          {demo.soon ? "Enquire now" : demo.kind === "software" ? "Get this software" : "Get this website"}
         </a>
       </div>
     </div>

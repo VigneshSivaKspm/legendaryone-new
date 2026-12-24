@@ -3,7 +3,7 @@ import { createPortal } from "react-dom";
 
 export const whatsappFor = (demo) =>
   `https://wa.me/917904596165?text=${encodeURIComponent(
-    `Hi Legendary One, I'm interested in a website like your ${demo.industry} demo (${demo.soon ? demo.name : demo.url}).`,
+    `Hi Legendary One, I'm interested in ${demo.kind === "software" ? "management software" : "a website"} like your ${demo.industry} demo (${demo.soon ? demo.name : demo.url}).`,
   )}`;
 
 const DEVICES = ["desktop", "mobile"];
@@ -162,7 +162,7 @@ const DemoPreview = ({ demo, onClose, onStep }) => {
           rel="noopener noreferrer"
           className="hidden md:inline-flex px-4 py-2 rounded-lg bg-white text-navy text-xs font-bold whitespace-nowrap hover:bg-slate-100"
         >
-          Get this website
+          {demo.kind === "software" ? "Get this software" : "Get this website"}
         </a>
       </div>
 

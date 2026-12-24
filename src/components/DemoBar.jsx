@@ -1,20 +1,19 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { DEMO_CATEGORIES, demos } from "../data/demos";
-
-const chips = [
-  { id: "all", label: "All", count: demos.length },
-  ...DEMO_CATEGORIES.map((c) => ({
-    ...c,
-    count: demos.filter((d) => d.category === c.id).length,
-  })),
-];
+import { DEMO_CATEGORIES } from "../data/demos";
 
 const arrow =
   "hidden lg:flex w-8 h-8 flex-shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-navy hover:border-azure hover:text-azure disabled:opacity-30 disabled:pointer-events-none transition-colors";
 
 // The only bar on the Demo page: way back, search, categories, quote.
-const DemoBar = ({ category, search, onSearch, onCategory }) => {
+const DemoBar = ({ items, category, search, onSearch, onCategory }) => {
+  const chips = [
+    { id: "all", label: "All", count: items.length },
+    ...DEMO_CATEGORIES.map((c) => ({
+      ...c,
+      count: items.filter((d) => d.category === c.id).length,
+    })),
+  ];
   const trackRef = useRef(null);
   const [edges, setEdges] = useState({ start: true, end: true });
 

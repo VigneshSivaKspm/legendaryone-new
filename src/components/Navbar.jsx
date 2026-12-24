@@ -88,6 +88,9 @@ const Navbar = ({ announcementVisible = false }) => {
           <NavItem to="/">Home</NavItem>
           <NavItem to="/about">About</NavItem>
           <DemoLink className="flex mx-1" />
+          <span className="hidden xl:flex">
+            <NavItem to="/products">Products</NavItem>
+          </span>
           <NavItem to="/projects">
             <span className="flex items-center gap-1.5">
               Portfolio
@@ -209,6 +212,7 @@ const Navbar = ({ announcementVisible = false }) => {
                   {[
                     ["technologies", "Tech Stack"],
                     ["leadership", "Reviews"],
+                    ["products", "Products"],
                     ["industries", "Industries"],
                   ].map(([path, label]) => (
                     <Link
@@ -284,6 +288,7 @@ const Navbar = ({ announcementVisible = false }) => {
             {[
               ["/", "Home"],
               ["/about", "About"],
+              ["/products", "Products"],
               ["/services", "Services"],
               ["/technologies", "Tech Stack"],
               ["/leadership", "Reviews"],
