@@ -4,8 +4,10 @@ import { demos } from "../data/demos";
 
 const copy = {
   path: "/demo",
-  crumb: "Demo",
-  badge: "Live Demos",
+  section: "websites",
+  cross: { to: "/products", label: "Need software too? Explore 50 ready products" },
+  crumb: "Website",
+  badge: "Live Websites",
   title: "See Your Website",
   titleAccent: "Before We Build It",
   subtitle: "Pick your industry and open a working demo. We make it yours.",

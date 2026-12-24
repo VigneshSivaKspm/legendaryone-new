@@ -81,16 +81,14 @@ const Navbar = ({ announcementVisible = false }) => {
         </div>
 
         {/* Demo link for tablet widths (phones use the menu) */}
-        <DemoLink className="hidden sm:flex lg:hidden" />
+        <SectionPill to="/demo" label="Website" tone="azure" className="hidden sm:flex lg:hidden" />
 
         {/* Desktop Nav */}
         <div className="hidden lg:flex items-center gap-0.5 whitespace-nowrap" ref={dropdownRef}>
           <NavItem to="/">Home</NavItem>
           <NavItem to="/about">About</NavItem>
-          <DemoLink className="flex mx-1" />
-          <span className="hidden xl:flex">
-            <NavItem to="/products">Products</NavItem>
-          </span>
+          <SectionPill to="/demo" label="Website" tone="azure" className="flex mx-1" />
+          <SectionPill to="/products" label="Products" tone="navy" className="hidden xl:flex mr-1" />
           <NavItem to="/projects">
             <span className="flex items-center gap-1.5">
               Portfolio
@@ -284,11 +282,13 @@ const Navbar = ({ announcementVisible = false }) => {
       {isOpen && (
         <div className="lg:hidden bg-white border-t border-gray-100 shadow-xl">
           <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
-            <DemoLink className="flex justify-center py-3 mb-2" />
+            <div className="grid grid-cols-2 gap-2 mb-2">
+              <SectionPill to="/demo" label="Website" tone="azure" className="flex justify-center py-3" />
+              <SectionPill to="/products" label="Products" tone="navy" className="flex justify-center py-3" />
+            </div>
             {[
               ["/", "Home"],
               ["/about", "About"],
-              ["/products", "Products"],
               ["/services", "Services"],
               ["/technologies", "Tech Stack"],
               ["/leadership", "Reviews"],
@@ -336,23 +336,27 @@ const Navbar = ({ announcementVisible = false }) => {
   );
 };
 
-// Highlighted "Demo" pill with a live dot.
-const DemoLink = ({ className = "" }) => (
+// Highlighted section pills ("Website", "Products") with a live dot. They are
+// solid and glowing so visitors notice them in the header.
+const PILL_TONES = {
+  azure: "bg-azure text-white shadow-[0_4px_14px_rgba(42,127,255,0.45)] hover:bg-azure-dark",
+  navy: "bg-navy text-white shadow-[0_4px_14px_rgba(15,23,42,0.35)] hover:bg-navy-800",
+};
+
+const SectionPill = ({ to, label, tone, className = "" }) => (
   <RouterNavLink
-    to="/demo"
+    to={to}
     className={({ isActive }) =>
-      `items-center gap-1.5 px-3 py-1.5 rounded-full text-[13px] font-black uppercase tracking-wide transition-all duration-200 ${
-        isActive
-          ? "bg-navy text-white shadow-md"
-          : "bg-azure/10 text-azure hover:bg-navy hover:text-white"
-      } ${className}`
+      `items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[13px] font-black uppercase tracking-wide transition-all duration-200 hover:-translate-y-0.5 ${
+        PILL_TONES[tone]
+      } ${isActive ? "ring-2 ring-offset-2 ring-azure/60" : ""} ${className}`
     }
   >
     <span className="relative flex w-2 h-2">
       <span className="absolute inset-0 rounded-full bg-llime animate-ping opacity-75" />
       <span className="relative w-2 h-2 rounded-full bg-llime" />
     </span>
-    Demo
+    {label}
   </RouterNavLink>
 );
 

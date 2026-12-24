@@ -1,12 +1,31 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { DEMO_CATEGORIES } from "../data/demos";
+import { DEMO_CATEGORIES, demos } from "../data/demos";
+import { products } from "../data/products";
 
 const arrow =
   "hidden lg:flex w-8 h-8 flex-shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-navy hover:border-azure hover:text-azure disabled:opacity-30 disabled:pointer-events-none transition-colors";
 
-// The only bar on the Demo page: way back, search, categories, quote.
-const DemoBar = ({ items, category, search, onSearch, onCategory }) => {
+const SECTIONS = [
+  {
+    id: "websites",
+    to: "/demo",
+    label: "Websites",
+    count: demos.length,
+    icon: "M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9",
+  },
+  {
+    id: "products",
+    to: "/products",
+    label: "Products",
+    count: products.length,
+    icon: "M4 5a1 1 0 011-1h4a1 1 0 011 1v5a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm10 0a1 1 0 011-1h4a1 1 0 011 1v2a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 16a1 1 0 011-1h4a1 1 0 011 1v3a1 1 0 01-1 1H5a1 1 0 01-1-1v-3zm10-4a1 1 0 011-1h4a1 1 0 011 1v7a1 1 0 01-1 1h-4a1 1 0 01-1-1v-7z",
+  },
+];
+
+// The only bar on these pages: way back, Websites / Products switch, search,
+// categories and quote.
+const DemoBar = ({ section, items, category, search, onSearch, onCategory }) => {
   const chips = [
     { id: "all", label: "All", count: items.length },
     ...DEMO_CATEGORIES.map((c) => ({
@@ -61,23 +80,59 @@ const DemoBar = ({ items, category, search, onSearch, onCategory }) => {
           </span>
         </Link>
 
+        {/* Websites / Products switch: the main way between the two sections */}
+        <nav
+          aria-label="Browse websites or products"
+          className="order-2 flex flex-1 lg:flex-none p-1 gap-1 rounded-xl bg-navy shadow-[0_6px_18px_rgba(15,23,42,0.28)]"
+        >
+          {SECTIONS.map((s) => {
+            const active = section === s.id;
+            return (
+              <Link
+                key={s.id}
+                to={s.to}
+                aria-current={active ? "page" : undefined}
+                className={`relative flex flex-1 lg:flex-none items-center justify-center gap-2 px-3 sm:px-5 py-2 rounded-lg text-[13px] sm:text-sm font-extrabold whitespace-nowrap transition-all duration-200 ${
+                  active
+                    ? "bg-azure text-white shadow-[0_0_18px_rgba(42,127,255,0.7)]"
+                    : "text-white hover:bg-white/15"
+                }`}
+              >
+                <svg className="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={s.icon} />
+                </svg>
+                {s.label}
+                <span className={`px-1.5 py-0.5 rounded-md text-[10px] font-black ${active ? "bg-white/25" : "bg-white/15"}`}>
+                  {s.count}
+                </span>
+                {!active && (
+                  <span className="absolute -top-1 -right-1 flex w-2.5 h-2.5" aria-hidden="true">
+                    <span className="absolute inset-0 rounded-full bg-llime animate-ping opacity-80" />
+                    <span className="relative w-2.5 h-2.5 rounded-full bg-llime" />
+                  </span>
+                )}
+              </Link>
+            );
+          })}
+        </nav>
+
         <input
           type="search"
           value={search}
           onChange={(e) => onSearch(e.target.value)}
           placeholder="Search your industry…"
-          aria-label="Search demos"
-          className="order-2 flex-1 min-w-0 lg:flex-none lg:w-52 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm text-navy placeholder:text-slate-400 focus:outline-none focus:border-azure focus:ring-4 focus:ring-azure/10"
+          aria-label="Search by industry"
+          className="order-3 flex-1 min-w-0 lg:flex-none lg:w-48 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm text-navy placeholder:text-slate-400 focus:outline-none focus:border-azure focus:ring-4 focus:ring-azure/10"
         />
 
         <Link
           to="/contact"
-          className="order-3 lg:order-4 flex-shrink-0 px-4 py-2 rounded-lg bg-navy text-white text-xs font-semibold whitespace-nowrap hover:bg-azure transition-colors"
+          className="order-4 lg:order-5 flex-shrink-0 px-4 py-2 rounded-lg bg-navy text-white text-xs font-semibold whitespace-nowrap hover:bg-azure transition-colors"
         >
           Free Quote
         </Link>
 
-        <div className="order-4 lg:order-3 w-full lg:w-auto lg:flex-1 min-w-0 flex items-center gap-1.5">
+        <div className="order-5 lg:order-4 w-full lg:w-auto lg:flex-1 min-w-0 flex items-center gap-1.5">
           <button type="button" className={arrow} onClick={() => nudge(-1)} disabled={edges.start} aria-label="Scroll categories left">
             ‹
           </button>
@@ -86,7 +141,7 @@ const DemoBar = ({ items, category, search, onSearch, onCategory }) => {
             onScroll={measure}
             className="relative flex-1 min-w-0 flex gap-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             role="group"
-            aria-label="Filter demos by category"
+            aria-label="Filter by category"
           >
             {chips.map((c) => (
               <button

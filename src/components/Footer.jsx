@@ -19,7 +19,7 @@ const Footer = () => {
     { label: "About Us", href: "/about" },
     { label: "Our Services", href: "/services" },
     { label: "Portfolio", href: "/projects" },
-    { label: "Demo", href: "/demo" },
+    { label: "Website", href: "/demo" },
     { label: "Products", href: "/products" },
     { label: "Tech Stack", href: "/technologies" },
     { label: "Reviews", href: "/leadership" },

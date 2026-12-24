@@ -4,6 +4,8 @@ import { products } from "../data/products";
 
 const copy = {
   path: "/products",
+  section: "products",
+  cross: { to: "/demo", label: "Need a website? Explore 50 website demos" },
   crumb: "Products",
   badge: "Completed Products",
   title: "Software Built to",

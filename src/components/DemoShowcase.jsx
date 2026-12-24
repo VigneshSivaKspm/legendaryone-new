@@ -98,6 +98,7 @@ const DemoShowcase = ({ items, copy }) => {
       />
 
       <DemoBar
+        section={copy.section}
         items={items}
         category={category}
         search={search}
@@ -106,7 +107,7 @@ const DemoShowcase = ({ items, copy }) => {
       />
 
       {/* Hero, kept short so the items are on the first screen */}
-      <section className="relative overflow-hidden pt-8 pb-6 bg-gradient-to-b from-[#f0f7ff] to-white">
+      <section className="relative overflow-hidden pt-10 pb-6 bg-gradient-to-b from-[#f0f7ff] to-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center relative">
           <span className="inline-flex items-center gap-2 px-3 py-1 text-[11px] font-bold text-azure bg-azure/10 rounded-full uppercase tracking-widest mb-3">
             {liveItems.length} {copy.badge} · {DEMO_CATEGORIES.length} Categories
@@ -115,6 +116,13 @@ const DemoShowcase = ({ items, copy }) => {
             {copy.title} <span className="text-azure">{copy.titleAccent}</span>
           </h1>
           <p className="text-slate-500 text-sm sm:text-base">{copy.subtitle}</p>
+          <Link
+            to={copy.cross.to}
+            className="group mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy text-white text-sm font-bold shadow-[0_8px_22px_rgba(15,23,42,0.25)] hover:bg-azure hover:-translate-y-0.5 transition-all"
+          >
+            {copy.cross.label}
+            <span className="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
+          </Link>
         </div>
 
         <Showreel items={liveItems} />
