@@ -1,11 +1,12 @@
 import React from "react";
 import DemoShowcase from "../components/DemoShowcase";
 import { demos } from "../data/demos";
+import { products } from "../data/products";
 
 const copy = {
   path: "/demo",
   section: "websites",
-  cross: { to: "/products", label: "Need software too? Explore 50 ready products" },
+  cross: { to: "/products", label: `Need software too? Explore ${products.length} ready products` },
   crumb: "Website",
   badge: "Live Websites",
   title: "See Your Website",

@@ -1,16 +1,17 @@
 import React from "react";
 import DemoShowcase from "../components/DemoShowcase";
 import { products } from "../data/products";
+import { demos } from "../data/demos";
 
 const copy = {
   path: "/products",
   section: "products",
-  cross: { to: "/demo", label: "Need a website? Explore 50 website demos" },
+  cross: { to: "/demo", label: `Need a website? Explore ${demos.filter((d) => !d.soon).length} website demos` },
   crumb: "Products",
   badge: "Completed Products",
   title: "Software Built to",
   titleAccent: "Run Your Business",
-  subtitle: "Working ERP and CRM systems for every industry. Open one and try it.",
+  subtitle: "Working ERP, CRM and AI-assisted tools for every industry. Open one and try it.",
   cta: "Tell us how your business works and we will build the software around it.",
   seoTitle: (n) => `${n} Ready Business Software Products (ERP & CRM) | Legendary One`,
   seoDescription: (n) =>

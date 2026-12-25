@@ -31,7 +31,7 @@ const DemoBar = ({ section, items, category, search, onSearch, onCategory }) => 
     ...DEMO_CATEGORIES.map((c) => ({
       ...c,
       count: items.filter((d) => d.category === c.id).length,
-    })),
+    })).filter((c) => c.count > 0),
   ];
   const trackRef = useRef(null);
   const [edges, setEdges] = useState({ start: true, end: true });

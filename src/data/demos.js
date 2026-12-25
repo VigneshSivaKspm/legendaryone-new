@@ -42,9 +42,10 @@ export const DEMO_CATEGORIES = [
   { id: "property", label: "Property & Construction" },
   { id: "retail", label: "Retail" },
   { id: "automotive", label: "Automotive & Transport" },
-  { id: "manufacturing", label: "Manufacturing" },
+  { id: "manufacturing", label: "Manufacturing & Agri" },
   { id: "home-services", label: "Home Services" },
   { id: "business", label: "Business & Community" },
+  { id: "ai-tools", label: "AI & Productivity" },
 ];
 
 export const demos = [
