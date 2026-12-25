@@ -66,14 +66,14 @@ const DemoBar = ({ section, items, category, search, onSearch, onCategory }) => 
 
   return (
     <div className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/70 shadow-sm">
-      <div className="max-w-[1600px] mx-auto px-3 sm:px-5 py-2.5 flex flex-wrap lg:flex-nowrap items-center gap-2 lg:gap-3">
+      <div className="max-w-[1600px] mx-auto px-3 sm:px-5 py-2 flex flex-wrap lg:flex-nowrap items-center gap-2 lg:gap-3">
         <Link
           to="/"
           className="order-1 flex items-center gap-2 flex-shrink-0 rounded-full py-1 pl-1 pr-2 hover:bg-slate-100 transition-colors"
           aria-label="Back to Legendary One website"
         >
           <span className="text-slate-400 text-lg leading-none">←</span>
-          <img src="/logo.png" alt="" className="w-7 h-7 object-contain" />
+          <img src="/logo.png" alt="" className="w-6 h-6 object-contain" />
           <span className="hidden xl:inline font-black text-[13px] tracking-tight whitespace-nowrap">
             <span className="bg-gradient-to-r from-azure to-llime bg-clip-text text-transparent">LEGENDARY</span>
             <span className="text-navy"> ONE</span>
@@ -92,7 +92,7 @@ const DemoBar = ({ section, items, category, search, onSearch, onCategory }) => 
                 key={s.id}
                 to={s.to}
                 aria-current={active ? "page" : undefined}
-                className={`relative flex flex-1 lg:flex-none items-center justify-center gap-2 px-3 sm:px-5 py-2 rounded-lg text-[13px] sm:text-sm font-extrabold whitespace-nowrap transition-all duration-200 ${
+                className={`relative flex flex-1 lg:flex-none items-center justify-center gap-2 px-3 sm:px-4 py-1.5 rounded-lg text-[13px] font-extrabold whitespace-nowrap transition-all duration-200 ${
                   active
                     ? "bg-azure text-white shadow-[0_0_18px_rgba(42,127,255,0.7)]"
                     : "text-white hover:bg-white/15"
@@ -122,12 +122,12 @@ const DemoBar = ({ section, items, category, search, onSearch, onCategory }) => 
           onChange={(e) => onSearch(e.target.value)}
           placeholder="Search your industry…"
           aria-label="Search by industry"
-          className="order-3 flex-1 min-w-0 lg:flex-none lg:w-48 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm text-navy placeholder:text-slate-400 focus:outline-none focus:border-azure focus:ring-4 focus:ring-azure/10"
+          className="order-3 flex-1 min-w-0 lg:flex-none lg:w-44 px-3.5 py-1.5 rounded-full border border-slate-200 bg-white text-sm text-navy placeholder:text-slate-400 focus:outline-none focus:border-azure focus:ring-4 focus:ring-azure/10"
         />
 
         <Link
           to="/contact"
-          className="order-4 lg:order-5 flex-shrink-0 px-4 py-2 rounded-lg bg-navy text-white text-xs font-semibold whitespace-nowrap hover:bg-azure transition-colors"
+          className="order-4 lg:order-5 flex-shrink-0 px-3.5 py-1.5 rounded-lg bg-navy text-white text-xs font-semibold whitespace-nowrap hover:bg-azure transition-colors"
         >
           Free Quote
         </Link>
@@ -149,7 +149,7 @@ const DemoBar = ({ section, items, category, search, onSearch, onCategory }) => 
                 type="button"
                 aria-pressed={category === c.id}
                 onClick={() => onCategory(c.id)}
-                className={`flex-shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border whitespace-nowrap transition-colors ${
+                className={`flex-shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold border whitespace-nowrap transition-colors ${
                   category === c.id
                     ? "bg-navy text-white border-navy"
                     : "bg-white text-slate-600 border-slate-200 hover:border-azure/40 hover:text-azure"

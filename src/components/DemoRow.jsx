@@ -6,7 +6,7 @@ const SLIDE_EVERY = 3500;
 const PAUSE_AFTER_TOUCH = 8000;
 
 const arrow =
-  "w-10 h-10 flex items-center justify-center rounded-full bg-white border border-slate-200 text-navy shadow-sm active:scale-90 transition-transform";
+  "w-9 h-9 flex items-center justify-center rounded-full bg-white border border-slate-200 text-navy shadow-sm active:scale-90 transition-transform";
 
 /**
  * One category of demos: a right-to-left sliding carousel on phones and a
@@ -75,10 +75,10 @@ const DemoRow = ({ items, onPreview, paused }) => {
       <div
         ref={trackRef}
         onScroll={handleScroll}
-        className="relative flex gap-4 overflow-x-auto snap-x snap-mandatory -mx-4 px-[9vw] pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 sm:gap-7 sm:mx-0 sm:px-0 sm:pt-2 sm:overflow-visible"
+        className="relative flex gap-3 overflow-x-auto snap-x snap-mandatory -mx-4 px-[12vw] pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 sm:gap-3.5 sm:mx-0 sm:px-0 sm:pt-1 sm:overflow-visible"
       >
         {items.map((demo) => (
-          <div key={demo.slug} className="flex w-[82vw] max-w-[360px] flex-shrink-0 snap-center sm:w-auto sm:max-w-none">
+          <div key={demo.slug} className="flex w-[76vw] max-w-[300px] flex-shrink-0 snap-center sm:w-auto sm:max-w-none">
             <DemoCard demo={demo} onPreview={onPreview} />
           </div>
         ))}

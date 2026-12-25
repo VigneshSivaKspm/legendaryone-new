@@ -10,7 +10,7 @@ import { DEMO_CATEGORIES } from "../data/demos";
 // A strip of screenshots drifting right to left under the headline.
 const Showreel = ({ items }) => (
   <div
-    className="hidden sm:block mt-6 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)]"
+    className="hidden sm:block mt-3 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)]"
     aria-hidden="true"
   >
     <div className="flex w-max mq-track" style={{ animationDuration: "80s" }}>
@@ -23,7 +23,7 @@ const Showreel = ({ items }) => (
           height="630"
           loading="lazy"
           decoding="async"
-          className="w-56 mr-4 my-2 rounded-xl border border-slate-200/80 shadow-md"
+          className="w-40 mr-3 my-1 rounded-lg border border-slate-200/80 shadow-md"
         />
       ))}
     </div>
@@ -107,18 +107,18 @@ const DemoShowcase = ({ items, copy }) => {
       />
 
       {/* Hero, kept short so the items are on the first screen */}
-      <section className="relative overflow-hidden pt-10 pb-6 bg-gradient-to-b from-[#f0f7ff] to-white">
+      <section className="relative overflow-hidden pt-5 pb-3 bg-gradient-to-b from-[#f0f7ff] to-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center relative">
-          <span className="inline-flex items-center gap-2 px-3 py-1 text-[11px] font-bold text-azure bg-azure/10 rounded-full uppercase tracking-widest mb-3">
+          <span className="inline-flex items-center gap-2 px-3 py-0.5 text-[10px] font-bold text-azure bg-azure/10 rounded-full uppercase tracking-widest mb-2">
             {liveItems.length} {copy.badge} · {DEMO_CATEGORIES.length} Categories
           </span>
-          <h1 className="font-display font-black text-3xl sm:text-4xl lg:text-5xl text-navy leading-tight mb-2">
+          <h1 className="font-display font-black text-2xl sm:text-3xl lg:text-4xl text-navy leading-tight mb-1">
             {copy.title} <span className="text-azure">{copy.titleAccent}</span>
           </h1>
-          <p className="text-slate-500 text-sm sm:text-base">{copy.subtitle}</p>
+          <p className="text-slate-500 text-xs sm:text-sm">{copy.subtitle}</p>
           <Link
             to={copy.cross.to}
-            className="group mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy text-white text-sm font-bold shadow-[0_8px_22px_rgba(15,23,42,0.25)] hover:bg-azure hover:-translate-y-0.5 transition-all"
+            className="group mt-3 inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-navy text-white text-xs sm:text-sm font-bold shadow-[0_8px_22px_rgba(15,23,42,0.25)] hover:bg-azure hover:-translate-y-0.5 transition-all"
           >
             {copy.cross.label}
             <span className="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
@@ -129,8 +129,8 @@ const DemoShowcase = ({ items, copy }) => {
       </section>
 
       {/* Gallery */}
-      <section id="demo-gallery" className="relative overflow-hidden bg-slate-50/70 pt-8 pb-20 scroll-mt-24 lg:scroll-mt-14">
-        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="demo-gallery" className="relative overflow-hidden bg-slate-50/70 pt-5 pb-14 scroll-mt-24 lg:scroll-mt-14">
+        <div className="max-w-[1800px] mx-auto px-4 sm:px-5 lg:px-6">
           <p className="sr-only" aria-live="polite">{visible.length} shown</p>
 
           {groups.length === 0 ? (
@@ -147,11 +147,11 @@ const DemoShowcase = ({ items, copy }) => {
             </div>
           ) : (
             groups.map((group) => (
-              <div key={group.id} className="mb-12">
-                <header className="flex items-center gap-3 mb-4">
-                  <span className="w-1 h-6 rounded-full bg-azure" />
-                  <h2 className="font-display font-black text-lg sm:text-2xl text-navy">{group.label}</h2>
-                  <span className="px-2.5 py-0.5 rounded-full bg-azure/10 text-azure text-xs font-black">
+              <div key={group.id} className="mb-7">
+                <header className="flex items-center gap-2.5 mb-3">
+                  <span className="w-1 h-5 rounded-full bg-azure" />
+                  <h2 className="font-display font-black text-base sm:text-lg text-navy">{group.label}</h2>
+                  <span className="px-2 py-0.5 rounded-full bg-azure/10 text-azure text-[11px] font-black">
                     {group.items.length}
                   </span>
                   <span className="flex-1 h-px bg-slate-200" />
@@ -167,16 +167,16 @@ const DemoShowcase = ({ items, copy }) => {
           )}
 
           {/* CTA */}
-          <div className="relative overflow-hidden rounded-2xl bg-navy px-6 py-12 sm:p-14 text-center">
+          <div className="relative overflow-hidden rounded-xl bg-navy px-6 py-8 sm:p-9 text-center">
             <div className="absolute inset-0 bg-dot-grid opacity-60 pointer-events-none" />
             <div className="relative">
-              <h2 className="font-display font-black text-2xl sm:text-3xl text-white mb-3">
+              <h2 className="font-display font-black text-xl sm:text-2xl text-white mb-2">
                 Don't see your industry?
               </h2>
-              <p className="text-slate-400 text-sm sm:text-base max-w-xl mx-auto mb-7">{copy.cta}</p>
+              <p className="text-slate-400 text-xs sm:text-sm max-w-xl mx-auto mb-5">{copy.cta}</p>
               <Link
                 to="/contact"
-                className="inline-block px-8 py-3.5 rounded-lg bg-white text-navy text-sm font-bold hover:bg-slate-100 transition-colors"
+                className="inline-block px-6 py-2.5 rounded-lg bg-white text-navy text-sm font-bold hover:bg-slate-100 transition-colors"
               >
                 Start your project
               </Link>
