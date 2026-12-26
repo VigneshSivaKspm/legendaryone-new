@@ -263,16 +263,6 @@ export const githubProjects = [
   },
   {
     year: "2026",
-    title: "Shalini S. — Portfolio",
-    desc: "Personal portfolio for a pharmaceutical quality-assurance and R&D professional: skills, education and projects.",
-    categories: ["Websites"],
-    link: "https://shalini-portfolio-amber.vercel.app",
-    image: "/projects/gh/shalini-portfolio.jpg",
-    tech: ["React", "Vite", "Tailwind CSS"],
-    status: "Live",
-  },
-  {
-    year: "2026",
     title: "Vivasaayas Ulagam",
     desc: "Agri products e-commerce store with catalogue, cart and special sale offers.",
     categories: ["E-commerce"],
