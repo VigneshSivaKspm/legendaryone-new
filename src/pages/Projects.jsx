@@ -106,6 +106,7 @@ const projectsData = [
   },
   {
     year: "2025",
+    date: "2025-10-16",
     title: "Spark Learning Hub",
     desc: "Expert tuition center offering personalized coaching for CBSE, ICSE, JEE, NEET, and CET exams with 95% success rate.",
     categories: ["Websites"],
@@ -146,6 +147,7 @@ const projectsData = [
   },
   {
     year: "2026",
+    date: "2026-04-02",
     title: "Eco Solar Enterprises",
     desc: "Leading provider of solar energy solutions, specializing in solar panels, inverters, and complete solar systems for residential and commercial use.",
     categories: ["Websites"],
@@ -156,8 +158,11 @@ const projectsData = [
   },
 ];
 
-// Featured client sites first, then the projects synced from GitHub.
-const allProjects = [...projectsData, ...githubProjects];
+// Newest first by exact Vercel creation date; entries without a date fall back to year.
+const sortKey = (p) => p.date || `${p.year}-00-00`;
+const allProjects = [...projectsData, ...githubProjects].sort((a, b) =>
+  sortKey(b).localeCompare(sortKey(a)),
+);
 const CATEGORIES = ["All", "Websites", "Web Apps", "E-commerce"];
 const PAGE_SIZE = 9;
 
@@ -292,8 +297,8 @@ const Projects = ({ hideSEO = false }) => {
                   data-aos="fade-up"
                   data-aos-delay={(i % PAGE_SIZE) * 50}
                 >
-                  {/* Image */}
-                  {p.image && (
+                  {/* Image (or clean gradient placeholder when a preview isn't available) */}
+                  {p.image ? (
                     <div className="relative h-44 overflow-hidden bg-slate-100">
                       <img
                         src={p.image}
@@ -304,6 +309,22 @@ const Projects = ({ hideSEO = false }) => {
                       {/* Gradient overlay */}
                       <div className="absolute inset-0 bg-gradient-to-t from-navy/20 to-transparent"></div>
                       {/* Badges */}
+                      <div className="absolute top-3 left-3 right-3 flex justify-between items-center">
+                        <span className="px-2.5 py-1 bg-gradient-to-r from-azure to-llime text-white text-xs font-bold rounded-full shadow">
+                          {p.year}
+                        </span>
+                        <span
+                          className={`px-2.5 py-1 text-xs font-bold rounded-full border ${statusColors[p.status] || statusColors.Live}`}
+                        >
+                          {p.status}
+                        </span>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="relative h-44 overflow-hidden bg-gradient-to-br from-navy via-azure-dark to-azure flex items-center justify-center">
+                      <span className="font-display font-black text-2xl text-white/90 tracking-tight px-4 text-center">
+                        {p.title}
+                      </span>
                       <div className="absolute top-3 left-3 right-3 flex justify-between items-center">
                         <span className="px-2.5 py-1 bg-gradient-to-r from-azure to-llime text-white text-xs font-bold rounded-full shadow">
                           {p.year}

@@ -1,0 +1,526 @@
+[
+  {
+    "slug": "scriptmath",
+    "status": 200,
+    "title": "ScriptaMath — Handwritten Math Paper to Editable Word &amp; ",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide",
+      "KaTeX"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "mobileshop-whatsapp-automation",
+    "status": 200,
+    "title": "LEO Mobile Shop — AI & WhatsApp Business Automation",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Framer Motion",
+      "Lucide",
+      "Recharts",
+      "AI"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "ai-teacher-beta-red",
+    "status": 200,
+    "title": "LearnMate AI — AI Teacher &amp; Supportive Companion",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Recharts"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "cab-booking-flax",
+    "status": 200,
+    "title": "Cab &amp; Group Travel – Cab &amp; Group Travel Booking, Tam",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "hotel-institute",
+    "status": 200,
+    "title": "Grand Elite IHMCT | ERP &amp; Virtual Hotel Training System",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "vidhairobotics",
+    "status": 200,
+    "title": "Vidhai Robotics — Smart Technology. Smarter Farming.",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "civil-engineer-app",
+    "status": 200,
+    "title": "BuildOne - Construction Made Simple",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Vue",
+      "Framer Motion"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "hotel-manegement-web-dashboard",
+    "status": 200,
+    "title": "GRAND ELITE HOTEL — Enterprise Hotel Management & Billing",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Vue",
+      "Lucide",
+      "Recharts"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "www.vibemedianetworks.in",
+    "status": 200,
+    "title": "Vibe Media Networks | Influencer Marketing & WFH Jobs India",
+    "tech": [
+      "Vite",
+      "Tailwind CSS"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "tamilnadu-bussines",
+    "status": 200,
+    "title": "Tamil Nadu Business | Online Business Directory Across Tamil",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "www.sicoinx.com",
+    "status": 200,
+    "title": "SI Coin (SICOINX) — A Clearer Way to Explore Digital Value",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "Tailwind CSS"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "temple-india",
+    "status": 200,
+    "title": "Temple India | Pilgrimage Tours, Temple Stays, Astrologers &",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "vandi-go",
+    "status": 200,
+    "title": "VandiGO — Book goods vehicles in Tamil Nadu",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Firebase"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "valanvandigo-driver",
+    "status": 200,
+    "title": "V Booking Driver",
+    "tech": [],
+    "jsNote": ""
+  },
+  {
+    "slug": "vandigoadmin",
+    "status": 200,
+    "title": "VandiGO · Super Admin",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "Tailwind CSS",
+      "React"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "poeage-hub-user",
+    "status": 200,
+    "title": "POEAGE HUB — Shop Online",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "poeage-hub-vendor",
+    "status": 200,
+    "title": "POEAGE HUB — Vendor Portal",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "poeage-hub-driver",
+    "status": 200,
+    "title": "POEAGE HUB — Driver Portal",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "poeage-hub-admin",
+    "status": 200,
+    "title": "POEAGE HUB Admin",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "www.peopletaxi.in",
+    "status": 200,
+    "title": "People Taxi | Outstation Cabs &amp; One Way Drop Taxi in Tam",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "React",
+      "Leaflet"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "www.nesamcabs.in",
+    "status": 200,
+    "title": "Nesam Cabs — Outstation Cabs &amp; One Way Drop Taxi in Tami",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "React",
+      "Leaflet"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "www.onewaycarrentals.in",
+    "status": 200,
+    "title": "One Way Car Rentals | One Way Taxi &amp; Drop Cabs in Tamil ",
+    "tech": [
+      "Vite",
+      "Firebase",
+      "React",
+      "Leaflet"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "nesamtravelsadmin",
+    "status": 200,
+    "title": "NESAM TOURS & TRAVELS — Super Admin Panel",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Vue",
+      "Firebase",
+      "Recharts",
+      "Leaflet"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "legendaryonehub",
+    "status": 200,
+    "title": "Legendary One Business OS",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Vue",
+      "Firebase",
+      "Lucide",
+      "Recharts",
+      "AI"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "k7fitnessstudio",
+    "status": 200,
+    "title": "K7 Admin — Gym Management",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "sreeaadithya",
+    "status": 200,
+    "title": "SREE AADHITYAA INTEGRATED SIDDHA AND DENTAL HEALTHCARE",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "sreeaadithyaadmin",
+    "status": 200,
+    "title": "SREE AADHITYAA — Admin",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Firebase"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "vtaxi",
+    "status": 200,
+    "title": "V TAXI | The People’s Choice | Official Pre-Launch Landing P",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "pest-control-user-worker",
+    "status": 200,
+    "title": "",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "pest-control-admin",
+    "status": 200,
+    "title": "PestPro Admin",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "whatsapp-automation-leo",
+    "status": 200,
+    "title": "Premium SaaS Dashboard Design",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide",
+      "Recharts"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "ajkksaptadmin",
+    "status": 200,
+    "title": "AJKKSAPT — Campus Management System",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Firebase",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "montrealcreditcustomer",
+    "status": 200,
+    "title": "Montreal Credit & Investment | Customer Portal",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "montrealcreditowner",
+    "status": 200,
+    "title": "Montreal Credit & Investment | Super Admin",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide",
+      "Recharts"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "montrealcreditadmin",
+    "status": 200,
+    "title": "Montreal Credit & Investment | Branch Operations",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "course1-six",
+    "status": 200,
+    "title": "karhikeyananalysis",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "herito-erp",
+    "status": 200,
+    "title": "Herito",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Firebase",
+      "Lucide",
+      "Recharts"
+    ],
+    "jsNote": " jsLen=1104331 head=(function(){const e=document.createElement(\"link\").relList;if(e&&e.supports&&e.supports(\"modulepreload\"))return;for(cons"
+  },
+  {
+    "slug": "parthipan-events-website",
+    "status": 200,
+    "title": "Parthipan Creation | Premium Event Management",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Lucide"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "secure-online-examination",
+    "status": 200,
+    "title": "secure-online-examination",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Firebase"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "bluebelladmin",
+    "status": 200,
+    "title": "GiftShop Admin Panel",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Vue",
+      "Firebase",
+      "Lucide",
+      "Recharts"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "email-validator-node",
+    "status": 200,
+    "title": "Deep Email Validator",
+    "tech": [],
+    "jsNote": ""
+  },
+  {
+    "slug": "pms-orpin-five",
+    "status": 200,
+    "title": "",
+    "tech": [
+      "React",
+      "Vue",
+      "Firebase",
+      "AI"
+    ],
+    "jsNote": ""
+  },
+  {
+    "slug": "www.tvkkasipalayam.in",
+    "status": 200,
+    "title": "TVK Kasipalayam | Tamilaga Vettri Kazhagam | அ தமிழக வெற்றி ",
+    "tech": [
+      "Vite",
+      "Tailwind CSS",
+      "React",
+      "Firebase",
+      "Lucide"
+    ],
+    "jsNote": ""
+  }
+]
