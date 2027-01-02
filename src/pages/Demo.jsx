@@ -6,7 +6,7 @@ import { products } from "../data/products";
 const copy = {
   path: "/demo",
   section: "websites",
-  cross: { to: "/products", label: `Need software too? Explore ${products.length} ready products` },
+  cross: { to: "/products", label: `Need software too? Explore ${products.filter((d) => !d.soon).length} ready products` },
   crumb: "Website",
   badge: "Live Websites",
   title: "See Your Website",
